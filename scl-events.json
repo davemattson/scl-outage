@@ -1,15 +1,14 @@
 [
   {
-    "id": 2264391,
+    "id": 2264822,
     "type": "PLANNED_OUTAGE",
-    "startTime": 1796485473000,
-    "lastUpdatedTime": 1796486043000,
+    "startTime": 1796489213000,
+    "lastUpdatedTime": 1796496123000,
     "etrTime": 1796679960000,
     "title": "Planned Outage",
-    "numPeople": 1,
-    "status": "Dispatched",
+    "numPeople": 2,
     "cause": "Planned Outage",
-    "identifier": "227347",
+    "identifier": "227350",
     "latitude": 47.64605,
     "longitude": -122.38503,
     "polygons": {
@@ -90,6 +89,97 @@
       "hasM": false
     },
     "city": "North Seattle",
+    "state": "WA"
+  },
+  {
+    "id": 2264888,
+    "startTime": 1796508912000,
+    "lastUpdatedTime": 1796509082000,
+    "etrTime": 1796530599000,
+    "title": "Outage",
+    "numPeople": 1,
+    "cause": "Investigating",
+    "identifier": "227359",
+    "latitude": 47.59949,
+    "longitude": -122.3203,
+    "polygons": {
+      "type": "polygon",
+      "spatialReference": {
+        "latestWkid": 4326,
+        "wkid": 4326
+      },
+      "rings": [
+        [
+          [
+            -122.32013,
+            47.59924
+          ],
+          [
+            -122.32024,
+            47.59918
+          ],
+          [
+            -122.32037,
+            47.59917
+          ],
+          [
+            -122.32048,
+            47.5992
+          ],
+          [
+            -122.3206,
+            47.59928
+          ],
+          [
+            -122.32067,
+            47.59938
+          ],
+          [
+            -122.3207,
+            47.5995
+          ],
+          [
+            -122.32067,
+            47.59963
+          ],
+          [
+            -122.3206,
+            47.59973
+          ],
+          [
+            -122.32047,
+            47.59982
+          ],
+          [
+            -122.32035,
+            47.59984
+          ],
+          [
+            -122.32023,
+            47.59982
+          ],
+          [
+            -122.32009,
+            47.59973
+          ],
+          [
+            -122.32002,
+            47.59963
+          ],
+          [
+            -122.32,
+            47.59948
+          ],
+          [
+            -122.32004,
+            47.59935
+          ]
+        ]
+      ],
+      "hasZ": false,
+      "hasM": false
+    },
+    "city": "South Seattle",
     "state": "WA"
   }
 ]
