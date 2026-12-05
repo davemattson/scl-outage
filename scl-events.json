@@ -1,14 +1,15 @@
 [
   {
-    "id": 2264277,
-    "startTime": 1796449611000,
-    "lastUpdatedTime": 1796452322000,
-    "etrTime": 1796472099000,
-    "title": "Outage",
+    "id": 2264391,
+    "type": "PLANNED_OUTAGE",
+    "startTime": 1796485473000,
+    "lastUpdatedTime": 1796486043000,
+    "etrTime": 1796679960000,
+    "title": "Planned Outage",
     "numPeople": 1,
     "status": "Dispatched",
-    "cause": "Investigating",
-    "identifier": "227345",
+    "cause": "Planned Outage",
+    "identifier": "227347",
     "latitude": 47.64605,
     "longitude": -122.38503,
     "polygons": {
